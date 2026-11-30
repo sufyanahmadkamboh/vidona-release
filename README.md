@@ -20,7 +20,7 @@ This repository only holds the installer. The source code is private.
 1. **Import** a long video. Vidona transcribes it with Deepgram (fast, paid with your own key) or with Whisper on your PC (free).
 2. **Find clips.** AI reads the transcript and suggests the best moments, with the reason for each one. The ones most likely to hook viewers and keep them watching come first as Top picks, and each clip starts on its first real line and ends on its punchline. You approve, trim and title them.
 3. **Frame in 9:16.** Each clip is framed on your PC, following faces and whoever is speaking.
-4. **Edit.** Each clip is drawn in one template for the whole clip, chosen for your brand: a rounded box with the title on top and the captions on one line under it, in ten looks, with one box or two. Nothing moves or changes size. Captions in ten styles, silence removal, music ducked under the voice, your watermark and credit line are free and without AI. An AI edit plan adds title options, key words and stock B-roll every 7–8 seconds, and you can change things in plain words. If you prefer more motion, the Lively style adds animated graphics on frosted glass, punch-in zooms, an opening title and sound effects.
+4. **Edit.** Each clip is drawn in one template for the whole clip, chosen for your brand: a rounded box with the title on top and the captions on one line under it, in ten looks, with one box or two. The look a brand starts with has a grid that moves behind the box; nothing else moves or changes size. The picture is mirrored unless you switch that off for a brand or a clip. Captions in ten styles, silence removal, music ducked under the voice, your watermark and credit line are free and without AI. An AI edit plan adds title options, key words and stock B-roll every 7–8 seconds, and you can change things in plain words. Any B-roll can be replaced with a clip or a picture of your own, moved or made longer by dragging it, and you can add your own without a plan. If you prefer more motion, the Lively style adds animated graphics on frosted glass, punch-in zooms, an opening title and sound effects.
 5. **Export** finished clips with their caption files, covers and post text for TikTok, YouTube Shorts and Instagram Reels (title, caption and hashtags, written to each platform's rules), ready to post.
 
 ## Requirements
@@ -37,7 +37,7 @@ This repository only holds the installer. The source code is private.
 This early version is signed with a test certificate, not a commercial one. Windows SmartScreen may therefore show "Windows protected your PC" or "Unknown publisher". If you trust this download, choose **More info** and then **Run anyway**. Each release lists the installer's SHA-256 checksum, so you can check the file you downloaded:
 
 ```powershell
-Get-FileHash .\Vidona-Setup-0.5.0.exe -Algorithm SHA256
+Get-FileHash .\Vidona-Setup-0.6.0.exe -Algorithm SHA256
 ```
 
 To update, download the newest installer and run it. Your projects and settings are kept.
