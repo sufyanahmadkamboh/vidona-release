@@ -42,7 +42,7 @@ On a Mac: open the `.dmg`, drag Clipona to Applications, and the first time choo
 This early version is signed with a test certificate, not a commercial one. Windows SmartScreen may therefore show "Windows protected your PC" or "Unknown publisher". If you trust this download, choose **More info** and then **Run anyway**. Each release lists the installer's SHA-256 checksum, so you can check the file you downloaded:
 
 ```powershell
-Get-FileHash .\Clipona-Setup-0.19.3.exe -Algorithm SHA256
+Get-FileHash .\Clipona-Setup-0.19.4.exe -Algorithm SHA256
 ```
 
 To update, download the newest installer and run it. Your projects and settings are kept.
